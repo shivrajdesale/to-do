@@ -10,3 +10,6 @@ button:active{transform:translateY(1px)}
 .todo-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-bottom:1px solid #f0f0f0}
 .todo-item span{word-break:break-word}
 .delete{background:#e55353}
+
+.todo-item span{cursor:pointer}
+.todo-item span.completed{ text-decoration:line-through; color:#888 }

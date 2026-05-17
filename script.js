@@ -18,6 +18,8 @@ document.addEventListener('DOMContentLoaded', ()=>{
 
     const span = document.createElement('span');
     span.textContent = text;
+    span.className = 'todo-text';
+    span.addEventListener('click', ()=> { span.classList.toggle('completed'); });
 
     const btn = document.createElement('button');
     btn.type = 'button';
